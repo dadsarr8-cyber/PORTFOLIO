@@ -6,7 +6,7 @@
 
 | Version | Fichier |
 |---|---|
-| Français | [CV/CV Pape Aldiouma SARR EN .pdf](CV/CV Pape Aldiouma SARR EN .pdf) |
+| Français | [CV/CV Pape Aldiouma SARR FR.pdf](CV/CV_Pape_Aldiouma_SARR_FR.pdf) |
 | Anglais | [CV/CV Pape Aldiouma SARR EN .pdf](CV/CV_Pape_Aldiouma_SARR_EN.pdf) |
 
 ## Projets
